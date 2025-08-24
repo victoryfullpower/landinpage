@@ -1,0 +1,32 @@
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Archivos temporales
+*.tmp
+*.temp
+*.log
+
+# Archivos de configuración local
+.env
+.env.local
+
+# Dependencias de Node.js (si las hubiera)
+node_modules/
+npm-debug.log*
+
+# Archivos de IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Archivos de respaldo
+*.bak
+*.backup
+
+# Imágenes grandes (se subirán por separado)
+imagenes/*.jpg
+imagenes/*.png
+imagenes/*.gif
+imagenes/*.webp
